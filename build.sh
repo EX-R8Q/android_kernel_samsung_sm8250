@@ -184,7 +184,7 @@ build_anykernel() {
 	cp -f "${dtbf}" "${ANYKERNEL_DIR}/dtb" || abort "Failed to copy dtb!"
 	cp -f "${dtbof}" "${ANYKERNEL_DIR}/dtbo.img" || abort "Failed to copy dtbo.img!"
 
-	local zip_name="Kernel-${CODENAME}-$(date +%m%d%Y-%H%M).zip"
+	local zip_name="KERNEL-KSU-${CODENAME}-$(date +%m%d%Y-%H%M).zip"
 	( cd "${ANYKERNEL_DIR}" || exit 1
 		rm -rf .git
 		zip -r9 "${KDIR}/${zip_name}" ./* -x "*.git*" -x "README.md"
